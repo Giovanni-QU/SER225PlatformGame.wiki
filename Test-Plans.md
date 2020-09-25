@@ -5,6 +5,8 @@
 | 2.	Navigate to the end of the level, move right (and avoid the box) until the cat is no longer visible on the screen and then try to move back to the original position. | The cat should disappear off the screen and reappear once moved back to the original position. | **Fail** |
 
 
+***
+
 
 **Interactive Water Test**
 | Test Steps | Expected Result | Pass/Fail |
@@ -12,6 +14,8 @@
 | 1.	Move the cat into the water source. | An oxygen timer should appear alerting the player as to how much time they have left in the water. | **Fail** |
 | 2.	Keep the cat in the water source until the oxygen timer runs out. | The cat should run out of oxygen and die. | **Fail** |
 
+
+***
 
 
 **Updated Pause Button**
@@ -23,6 +27,8 @@
 | 4.	Press the pause button again. | The game will pause. | Pass |
 
 
+***
+
 
 **How to Play Section**
 | Test Steps | Expected Result | Pass/Fail |
@@ -32,6 +38,8 @@
 | 3.	A next button will appear to show the remainder of the instruction. | This will show the next slide of the controls of the game. | **Fail**|
 | 4.	A back button will then appear, which when pressed will return to the how to play menu. | This will return the player back to the main menu. | **Fail** |
 
+
+***
 
 
 **Story Test**
@@ -44,6 +52,7 @@
 | 5.	Finish the game. | The game ends and the story ends. | **Fail**|
 
 
+***
 
 
 **Powerups**
@@ -54,6 +63,7 @@
 | 3.	Hairball hits an enemy. | The hairball hits and enemy and the enemy dies.  | **Fail** |
 
 
+***
 
 
 **Character Attack**
@@ -64,6 +74,7 @@
 | 3.	Press attack button once hairball power-up is acquired.  | Spawns a hairball projectile.  If the hair ball hits an enemy; the enemy is killed.     | **Fail** |
 
 
+***
 
 
 **More Interactive NPCs**
