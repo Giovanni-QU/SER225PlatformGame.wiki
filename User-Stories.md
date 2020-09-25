@@ -20,5 +20,5 @@
 - As a player, I would like to be able to protect myself from enemies and be able to utilize some sort of attack within the game, so I don’t feel as useless.
 
 **More Interactive NPCs**
-- 
+- As a player, I would like to encounter more NPC’s with varied speech to develop the story and keep me engaged with the game. 
 
