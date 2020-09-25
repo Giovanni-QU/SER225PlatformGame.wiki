@@ -27,9 +27,9 @@
 **How to Play Section**
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
-| 1.	Open the game. | The game opens and has a how to play option. | **Fail **|
-| 2.	Press the how to play button. | The how to play section opens with thorough explanation. | **Fail **|
-| 3.	A next button will appear to show the remainder of the instruction. | This will show the next slide of the controls of the game. | **Fail **|
+| 1.	Open the game. | The game opens and has a how to play option. | **Fail**|
+| 2.	Press the how to play button. | The how to play section opens with thorough explanation. | **Fail**|
+| 3.	A next button will appear to show the remainder of the instruction. | This will show the next slide of the controls of the game. | **Fail**|
 | 4.	A back button will then appear, which when pressed will return to the how to play menu. | This will return the player back to the main menu. | **Fail** |
 
 
@@ -37,21 +37,21 @@
 **Story Test**
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
-| 1.	Run the game and start the story. | The game starts and the introduction the story plays as a scrolling text across the screen. | **Fail **|
+| 1.	Run the game and start the story. | The game starts and the introduction the story plays as a scrolling text across the screen. | **Fail**|
 | 2.	Play the game and talk to a character | The character introduces themselves and adds to the story. | Pass |
-| 3.	Beat the level. | More story is introduced to the player. | **Fail **|
-| 4.	Start a new level. | The next level starts in a different scenery. | **Fail **|
-| 5.	Finish the game. | The game ends and the story ends. | **Fail **|
+| 3.	Beat the level. | More story is introduced to the player. | **Fail**|
+| 4.	Start a new level. | The next level starts in a different scenery. | **Fail**|
+| 5.	Finish the game. | The game ends and the story ends. | **Fail**|
 
 
 
 
-**Powerups**
+|**Powerups**|
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
-| 1.	Beat a level. | Obtain a new powerup for the next level. | **Fail ** |
-| 2.	Use the hairball powerup | The player presses shift and the hairball shoots forward. | **Fail ** |
-| 3.	Hairball hits an enemy. | The hairball hits and enemy and the enemy dies.  | **Fail ** |
+| 1.	Beat a level. | Obtain a new powerup for the next level. | **Fail** |
+| 2.	Use the hairball powerup | The player presses shift and the hairball shoots forward. | **Fail** |
+| 3.	Hairball hits an enemy. | The hairball hits and enemy and the enemy dies.  | **Fail** |
 
 
 
