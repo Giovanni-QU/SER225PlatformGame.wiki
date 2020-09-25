@@ -70,7 +70,7 @@
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
 | 1.	Jump on enemies' head  | Kills enemy and player takes no damage.  | **Fail** |
-| 2.	Run into enemy from front | Kills player since the attack is only effective from hitting the top of the player. | **Pass** |
+| 2.	Run into enemy from front | Kills player since the attack is only effective from hitting the top of the player. | Pass |
 | 3.	Press attack button once hairball power-up is acquired.  | Spawns a hairball projectile.  If the hair ball hits an enemy; the enemy is killed.     | **Fail** |
 
 
@@ -80,7 +80,7 @@
 **More Interactive NPCs**
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
-| 1.	As the player, press the interact button in front of an NPC  | When NPC is interacted with it speaks to the player  | **Pass** |
+| 1.	As the player, press the interact button in front of an NPC  | When NPC is interacted with it speaks to the player  | Pass |
 | 2.	Progress throughout the level and interact with different characters  | Each NPC you encounter should provide different dialogue that furthers the development of the story.  | **Fail** |
 
 
