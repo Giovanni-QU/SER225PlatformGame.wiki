@@ -46,7 +46,7 @@
 
 
 
-|**Powerups**|
+**Powerups**
 | Test Steps | Expected Result | Pass/Fail |
 | --- | --- | --- |
 | 1.	Beat a level. | Obtain a new powerup for the next level. | **Fail** |
