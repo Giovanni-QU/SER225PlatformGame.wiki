@@ -13,6 +13,8 @@
 **Story**
 - As a Player, I want an entertaining story so that the game will keep me engaged and wanting to see the end of the story.
 
+***
+
 **Powerups**
 - As a Player, I want an entertaining story so that the game will keep me engaged and wanting to see the end of the story.
 
@@ -22,3 +24,5 @@
 **More Interactive NPCs**
 - As a player, I would like to encounter more NPC’s with varied speech to develop the story and keep me engaged with the game. 
 
+
+***
